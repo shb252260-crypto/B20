@@ -1,0 +1,6 @@
+{
+  "name": "Metro Drift: Open World 3D",
+  "description": "A playable third-person open-world 3D city exploration and driving prototype built with Three.js and React.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
